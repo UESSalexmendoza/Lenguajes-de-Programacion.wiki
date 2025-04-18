@@ -9,8 +9,7 @@
 - [🔁 Estrategia de Git](Estrategia-Git)
 ## 🏠 Documentos
 - [📝 Actas](https://github.com/UESSalexmendoza/Lenguajes-de-Programacion/tree/main/Proyecto/Actas)
-
-- [📝 Conformación del equipo (PDF)](../blob/main/Proyecto/Actas/)
+- [📝 Documentacion General](https://github.com/UESSalexmendoza/Lenguajes-de-Programacion/tree/main/Proyecto/Documentacion%20General)
 
 ## 📁 Documentación Principal
 - [📄 README del Proyecto](../blob/main/README.md)
