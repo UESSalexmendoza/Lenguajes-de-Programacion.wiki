@@ -7,19 +7,6 @@ La plataforma permite a los ciudadanos registrar incidencias desde un mapa inter
 
 ---
 
-## 📚 Contenido de la Wiki
-
-| Sección | Descripción |
-|--------|-------------|
-| [Visión General](./Vision-General) | Introducción al sistema, propósito y problemática abordada. |
-| [Manual del Usuario](./Manual-del-Usuario) | Instrucciones paso a paso para ciudadanos, votantes y moderadores. |
-| [Instalación y despliegue](./Instalacion) | Cómo instalar el proyecto localmente con Django y MySQL. |
-| [Estructura del Proyecto](./Estructura) | Descripción técnica del backend, frontend y modelos de datos. |
-| [Requisitos del Sistema](./Requisitos) | Requisitos funcionales, no funcionales y de interfaces. |
-| [Futuras Mejoras](./Futuras-Mejoras) | Sugerencias de escalabilidad, app móvil, estadísticas y más. |
-
----
-
 ## 👨‍💻 Equipo de desarrollo
 
 - **Alex Mendoza** – Desarrollo general y documentación  
