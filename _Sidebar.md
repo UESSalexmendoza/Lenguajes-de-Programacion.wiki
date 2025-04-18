@@ -8,9 +8,9 @@
 - [🏗️ Diseño Arquitectónico](Diseño-Arquitectónico)
 - [🔁 Estrategia de Git](Estrategia-Git)
 ## 🏠 Documentos
-- [📝 Actas](../Proyecto/Actas)
+- [📝 Actas](https://github.com/UESSalexmendoza/Lenguajes-de-Programacion/tree/main/Proyecto/Actas)
 
-- [📝 Conformación del equipo (PDF)](../blob/main/Fase%201/Actas/01-Acta-de-Conformacion-del-Equipo.pdf)
+- [📝 Conformación del equipo (PDF)](../blob/main/Proyecto/Actas/)
 
 ## 📁 Documentación Principal
 - [📄 README del Proyecto](../blob/main/README.md)
