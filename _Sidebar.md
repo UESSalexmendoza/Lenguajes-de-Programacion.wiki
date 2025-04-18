@@ -1,6 +1,7 @@
 # 📚 Menú de Navegación
 
 - [🏠 Inicio](Home)
+- [💬 Selección del Proyecto](Seleccion-de-Proyecto)
 - [👥 Roles y Responsabilidades](Roles-y-Responsabilidades)
 - [📝 Bitácora de Decisiones](Bitácora-de-Decisiones)
 - [📅 Cronograma de Trabajo](Cronograma)
