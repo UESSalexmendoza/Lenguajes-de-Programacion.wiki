@@ -3,7 +3,7 @@
 - [🏠 Inicio](Home)
 - [👥 Roles y Responsabilidades](Roles-y-Responsabilidades)
 - [📝 Bitácora de Decisiones](Bitácora-de-Decisiones)
-- [📅 Cronograma Diario](Cronograma)
+- [📅 Cronograma de Trabajo](Cronograma)
 - [✅ Requerimientos del Sistema](Requerimientos-del-Sistema)
 - [🏗️ Diseño Arquitectónico](Diseño-Arquitectónico)
 - [🔁 Estrategia de Git](Estrategia-Git)
