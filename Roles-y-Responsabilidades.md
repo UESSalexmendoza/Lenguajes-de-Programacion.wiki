@@ -2,6 +2,26 @@
 
 A continuación se detallan las responsabilidades asignadas a cada integrante del equipo de desarrollo de VozUrbana, distribuidas por semana y área de trabajo.
 
+## 🧑‍💼 Equipo de desarrollo
+
+### **Alex Mendoza**
+- Líder de Proyecto  
+- Documentación general  
+- Desarrollo (backend y lógica del sistema)  
+- Control de calidad (QA)
+
+---
+
+### **Carlos Plua**
+- Desarrollo backend (modelos, controladores)  
+- Gestión de reportes y flujo de estados
+
+---
+
+### **David Tello**
+- Desarrollo frontend (interfaz de usuario, visualización de reportes)  
+- Pruebas funcionales (QA)
+
 ## 📅 Cronograma de tareas y responsables
 
 | Semana | Actividades                                                                 | Backend<br>Alex Mendoza | Frontend<br>Carlos Plua | QA / Docs<br>David Tello |
